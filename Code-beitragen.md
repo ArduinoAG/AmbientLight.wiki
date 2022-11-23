@@ -4,7 +4,7 @@ Durch Beitragen können alle ihren Code hochladen, dieser wird dann überprüft 
 
 ## Wie kann man beitragen?
 
-**Zunächst muss das Repo immer geforkt werden (siehe hier)**
+**Zunächst muss das Repo immer geforkt werden (siehe [hier](https://github.com/limEk1/AmbientLight/wiki/Forken))**
 
 1. Oben auf "Pull request" klicken
 
