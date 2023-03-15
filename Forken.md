@@ -8,16 +8,16 @@ Beim forken wird der Code eines Repositorys in ein eigenes Repository kopiert. D
 
 1. Auf "Fork" klicken
 
-![image](https://user-images.githubusercontent.com/117302494/203605207-1292c707-bf13-469b-a1bb-361c08446110.png)
+![image](https://user-images.githubusercontent.com/117302494/225387957-9f742c73-f368-45e0-9117-b2f6596edb54.png)
 
 2. Einen Namen und evtl. eine Beschreibung festlegen.
 
-![image](https://user-images.githubusercontent.com/117302494/203606000-219fa99d-5a09-4f63-abbd-69b4c14311e7.png)
+![image](https://user-images.githubusercontent.com/117302494/225388871-642d879c-defd-40c4-a24e-bf42d35b0c87.png)
 
 3. "Copy the main branch only" deaktivieren (Der Code zur Entwickling wird in der dev-Branch liegen)
 
-![image](https://user-images.githubusercontent.com/117302494/203606257-f7f39c1f-2f8b-4286-8ed6-32d30d4fc3bd.png)
+![image](https://user-images.githubusercontent.com/117302494/225389551-17d7d54d-feea-4fd4-a1da-22af7752aaa7.png)
 
 4. Auf "Create fork" klicken
 
-![image](https://user-images.githubusercontent.com/117302494/203606453-89f9fb86-f78b-4f74-8219-3756c33c8fd2.png)
+![image](https://user-images.githubusercontent.com/117302494/225390157-d8150adf-1eb1-46c1-9497-438d1b0c1c3b.png)
