@@ -8,26 +8,26 @@ Durch Beitragen können alle ihren Code hochladen, dieser wird dann überprüft 
 
 1. Oben auf "Pull request" klicken
 
-![image](https://user-images.githubusercontent.com/117302494/203600611-c6463bee-a169-40b8-84df-1e2543b1fb46.png)
+![image](https://user-images.githubusercontent.com/117302494/225369979-ac7f81b2-91aa-479f-b181-90008f85526c.png)
 
 2. Auf "New pull request" klicken
 
-![image](https://user-images.githubusercontent.com/117302494/203600911-0f776592-f697-4707-9f09-474453e29268.png)
+![image](https://user-images.githubusercontent.com/117302494/225370407-1a34648a-d4ec-451e-86bb-3a04bffce52e.png)
 
 3. Auf "Compare across forks" klicken
 
-![image](https://user-images.githubusercontent.com/117302494/203601711-d369ff3a-1ae3-4f1d-ba03-99ee4b202dbb.png)
+![image](https://user-images.githubusercontent.com/117302494/225375696-021c4cc0-d457-4c2c-824d-cfd122f8c675.png)
 
-4. Als "head repository" das geforkte repository und die Branch (muss normalerweise nicht geändert werden) auswählen. Die Branch des base repositorys auf "dev" stellen.
+4. Als "head repository" das geforkte repository und die Branch (muss normalerweise nicht geändert werden) auswählen. Die Branch des base repositorys auf "dev" stellen. Danach auf "Create pull request" klicken.
 
-![image](https://user-images.githubusercontent.com/117302494/203602261-51f30f19-3903-44f6-8fc2-5e08d353e1ae.png)
+![image](https://user-images.githubusercontent.com/117302494/225377862-7b7651b8-5071-46bc-bb43-04566eab1349.png)
 
 5. Eine Überschrift sowie eine Beschreibung hinzufügen. Rechts können noch weitere Optionen festgelegt werden, z.B. die Tags.
 
-![image](https://user-images.githubusercontent.com/117302494/203602690-5201b0b1-1027-4282-aee5-9ce52a53f976.png)
+![image](https://user-images.githubusercontent.com/117302494/225386510-ff342dad-d1ab-41da-8945-72e6355010f8.png)
 
 6. Auf "Create Pull Request" kliocken.
 
-![image](https://user-images.githubusercontent.com/117302494/203602745-2056b9c8-9ad2-456e-81b7-4fb0a834672c.png)
+![image](https://user-images.githubusercontent.com/117302494/225386800-c4d5a712-17d0-4e33-87a3-eb19dfc958ca.png)
 
 
